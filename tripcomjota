@@ -1,0 +1,14 @@
+# Inicializa um repositório Git local (se ainda não tiver)
+git init
+
+# Adiciona todos os arquivos do projeto
+git add .
+
+# Faz o primeiro commit
+git commit -m "Initial commit"
+
+# Conecta seu repositório local ao GitHub (troque o link pelo do seu repo)
+git remote add origin https://github.com/SEU_USUARIO/flightdealhunter.git
+
+# Envia os arquivos para o GitHub
+git push -u origin main
